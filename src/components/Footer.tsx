@@ -45,7 +45,7 @@ const Footer = () => {
           <div>
             <p className="text-sm font-semibold mb-3">Social</p>
             <div className="flex gap-3">
-              <a href="#" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
+              <a href="https://www.instagram.com/influence0rbit?igsh=MW5iN3Q4d2J5MnJnag==" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
                 <Instagram size={16} className="text-muted-foreground" />
               </a>
               <a href="#" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
