@@ -56,32 +56,13 @@ const ForBrandsSection = () => {
               InfluenceOrbit helps brands find, vet, and manage creator partnerships with a structured, results-driven approach. We operate as your external influencer marketing team.
             </p>
 
-            <div className="glass-card p-6 glow-blue">
-              <p className="text-sm text-muted-foreground mb-4">
-                To start working with InfluenceOrbit, contact us directly.
-              </p>
-              <div className="space-y-3 mb-6">
-                <div className="flex items-center gap-3">
-                  <Mail size={16} className="text-accent" />
-                  <a href="mailto:Influenceorbit15@gmail.com" className="text-sm hover:text-accent transition-colors">
-                    Influenceorbit15@gmail.com
-                  </a>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Phone size={16} className="text-accent" />
-                  <a href="tel:7070538208" className="text-sm hover:text-accent transition-colors">
-                    7070538208
-                  </a>
-                </div>
-              </div>
-              <a
-                href="mailto:Influenceorbit15@gmail.com?subject=InfluenceOrbit%20Brand%20Partnership%20Inquiry"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-accent text-accent-foreground font-medium text-sm hover:opacity-90 transition-opacity"
-              >
-                <Mail size={14} />
-                Contact Us
-              </a>
-            </div>
+            <a
+              href="mailto:Influenceorbit15@gmail.com?subject=InfluenceOrbit%20Brand%20Partnership%20Inquiry&body=Hi%20InfluenceOrbit%20Team%2C%0A%0AI%20am%20interested%20in%20partnering%20with%20you%20for%20influencer%20marketing.%0A%0APlease%20share%20more%20details.%0A%0ARegards"
+              className="group inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-accent text-accent-foreground font-medium hover:opacity-90 transition-all glow-blue"
+            >
+              <Mail size={16} />
+              Work With Us
+            </a>
           </motion.div>
         </div>
       </div>
