@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Mail, Phone, Search, ShieldCheck, LayoutList, DollarSign, MessageSquare, BarChart3 } from "lucide-react";
+import { Mail, Search, ShieldCheck, LayoutList, DollarSign, MessageSquare, BarChart3 } from "lucide-react";
 
 const benefits = [
   { icon: Search, text: "Find high-quality creators" },
