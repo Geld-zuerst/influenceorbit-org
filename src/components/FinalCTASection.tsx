@@ -34,12 +34,12 @@ const FinalCTASection = () => {
               Join as Creator
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
-            <button
-              onClick={() => document.getElementById("for-brands")?.scrollIntoView({ behavior: "smooth" })}
+            <a
+              href="mailto:Influenceorbit15@gmail.com?subject=InfluenceOrbit%20Brand%20Partnership%20Inquiry&body=Hi%20InfluenceOrbit%20Team%2C%0A%0AI%20am%20interested%20in%20partnering%20with%20you%20for%20influencer%20marketing.%0A%0APlease%20share%20more%20details.%0A%0ARegards"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-border hover:border-accent/50 text-foreground font-medium transition-colors"
             >
               Partner as Brand
-            </button>
+            </a>
           </div>
         </motion.div>
       </div>
