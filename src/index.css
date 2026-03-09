@@ -71,7 +71,7 @@
   }
 
   .gradient-text {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-[hsl(265,85%,60%)] via-[hsl(240,80%,65%)] to-[hsl(220,80%,55%)];
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[hsl(252,75%,58%)] via-[hsl(230,70%,62%)] to-[hsl(210,70%,60%)];
   }
 
   .gradient-border {
