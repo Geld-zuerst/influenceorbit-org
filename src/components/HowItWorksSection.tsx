@@ -1,8 +1,9 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import { ArrowRight } from "lucide-react";
 
 const steps = [
-  { num: "01", title: "Apply / Strategy Call", desc: "Submit your application or book a strategy call to get started." },
+  { num: "01", title: "Book a Strategy Call", desc: "Tell us your goals and we'll craft a custom influencer strategy for your brand." },
   { num: "02", title: "Creator Shortlisting", desc: "We identify and shortlist the best creators for your brand's niche." },
   { num: "03", title: "Negotiation & Structuring", desc: "We handle pricing negotiations and structure the campaign details." },
   { num: "04", title: "Campaign Execution", desc: "Creators deliver content while we manage timelines and communication." },
@@ -28,7 +29,6 @@ const HowItWorksSection = () => {
         </motion.div>
 
         <div className="relative">
-          {/* Vertical line */}
           <div className="absolute left-6 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-accent/50 to-transparent hidden sm:block" />
 
           <div className="space-y-8">
@@ -51,6 +51,22 @@ const HowItWorksSection = () => {
             ))}
           </div>
         </div>
+
+        {/* CTA after steps */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.5, delay: 0.9 }}
+          className="text-center mt-12"
+        >
+          <button
+            onClick={() => document.getElementById("brand-lead-form")?.scrollIntoView({ behavior: "smooth" })}
+            className="group inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-all glow-purple"
+          >
+            Book Your Free Strategy Call
+            <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </button>
+        </motion.div>
       </div>
     </section>
   );

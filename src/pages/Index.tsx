@@ -5,6 +5,7 @@ import SolutionSection from "@/components/SolutionSection";
 import ForCreatorsBrandsSection from "@/components/ForCreatorsBrandsSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
 import CommissionSection from "@/components/CommissionSection";
+import BrandLeadForm from "@/components/BrandLeadForm";
 import VisionSection from "@/components/VisionSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import FinalCTASection from "@/components/FinalCTASection";
@@ -20,6 +21,7 @@ const Index = () => {
       <ForCreatorsBrandsSection />
       <HowItWorksSection />
       <CommissionSection />
+      <BrandLeadForm />
       <VisionSection />
       <TestimonialsSection />
       <FinalCTASection />
