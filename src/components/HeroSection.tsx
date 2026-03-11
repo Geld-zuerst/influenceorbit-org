@@ -100,15 +100,15 @@ const HeroSection = () => {
               className="flex flex-wrap gap-6 justify-center lg:justify-start text-xs text-muted-foreground/60"
             >
               <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-green-500" />
+                <span className="w-2 h-2 rounded-full bg-primary" />
                 No Upfront Fees
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-green-500" />
+                <span className="w-2 h-2 rounded-full bg-primary" />
                 Vetted Creators Only
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-green-500" />
+                <span className="w-2 h-2 rounded-full bg-primary" />
                 ROI-Focused Campaigns
               </span>
             </motion.div>
