@@ -13,6 +13,16 @@ const creatorTestimonials = [
     author: "Lifestyle Creator",
     role: "Instagram Creator, 50K+ Followers",
   },
+  {
+    quote: "The team negotiated a deal that was 3x what I would have asked for myself. They truly understand a creator's worth.",
+    author: "Tech Reviewer",
+    role: "YouTube Creator, 120K+ Subscribers",
+  },
+  {
+    quote: "I was skeptical at first, but InfluenceOrbit connected me with brands that perfectly matched my audience. The results speak for themselves.",
+    author: "Fashion Influencer",
+    role: "Instagram Creator, 80K+ Followers",
+  },
 ];
 
 const brandTestimonials = [
@@ -26,6 +36,16 @@ const brandTestimonials = [
     author: "Growth Manager",
     role: "E-commerce Brand Partner",
   },
+  {
+    quote: "The ROI on our influencer campaigns improved by 4x after switching to InfluenceOrbit. Their creator matching is spot on.",
+    author: "Digital Marketing Head",
+    role: "Fashion Brand Partner",
+  },
+  {
+    quote: "No more back-and-forth with unreliable influencers. InfluenceOrbit handles everything — from outreach to final deliverables.",
+    author: "Startup Founder",
+    role: "Health & Wellness Brand",
+  },
 ];
 
 const TestimonialsSection = () => {
@@ -37,7 +57,7 @@ const TestimonialsSection = () => {
 
   return (
     <section ref={ref} className="py-24">
-      <div className="container mx-auto px-6 max-w-4xl">
+      <div className="container mx-auto px-6 max-w-5xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
