@@ -4,47 +4,47 @@ import { Star } from "lucide-react";
 
 const creatorTestimonials = [
   {
-    quote: "InfluenceOrbit helped me land my first serious brand collaboration. Their team handled everything professionally and I could just focus on creating content.",
-    author: "Content Creator",
-    role: "Instagram & YouTube Creator",
+    quote: "Pehle brands ko pitch karna bohot stressful tha, ab InfluenceOrbit se directly quality deals milti hain. Maine 2 months mein 3 paid collaborations kiye!",
+    author: "Ananya Sharma",
+    role: "Lifestyle & Fashion Creator, 65K Followers",
   },
   {
-    quote: "Before InfluenceOrbit, I used to spend hours pitching brands with no response. Now I get quality brand deals consistently without the hustle.",
-    author: "Lifestyle Creator",
-    role: "Instagram Creator, 50K+ Followers",
+    quote: "InfluenceOrbit ki team ne meri first brand deal negotiate ki jo meri expectation se kaafi zyada thi. Creators ke liye genuinely helpful platform hai.",
+    author: "Rohit Verma",
+    role: "Tech & Gadget Reviewer, 1.2L Subscribers",
   },
   {
-    quote: "The team negotiated a deal that was 3x what I would have asked for myself. They truly understand a creator's worth.",
-    author: "Tech Reviewer",
-    role: "YouTube Creator, 120K+ Subscribers",
+    quote: "As a small creator, I never thought brands would approach me. InfluenceOrbit matched me with 2 skincare brands within my first week!",
+    author: "Priya Patel",
+    role: "Beauty & Skincare Creator, 28K Followers",
   },
   {
-    quote: "I was skeptical at first, but InfluenceOrbit connected me with brands that perfectly matched my audience. The results speak for themselves.",
-    author: "Fashion Influencer",
-    role: "Instagram Creator, 80K+ Followers",
+    quote: "Content creation pe focus karna tha, baaki sab — negotiation, contracts, payments — InfluenceOrbit handle karta hai. Best decision joining them.",
+    author: "Karan Mehta",
+    role: "Fitness & Health Creator, 90K Followers",
   },
 ];
 
 const brandTestimonials = [
   {
-    quote: "Our influencer campaigns finally have structure and measurable results. InfluenceOrbit brought the professionalism we were looking for.",
-    author: "Brand Marketing Lead",
-    role: "D2C Brand Partner",
+    quote: "Humne pehle directly influencers se deal kiya — fake followers, late deliveries. InfluenceOrbit ke through sab verified aur professional tha. Campaign ROI 3x improve hua.",
+    author: "Sneha Agarwal",
+    role: "Marketing Head, FreshBasket (D2C Food Brand)",
   },
   {
-    quote: "We struggled with fake followers and overpriced creators. InfluenceOrbit's vetting process saved us time and budget on every campaign.",
-    author: "Growth Manager",
-    role: "E-commerce Brand Partner",
+    quote: "We launched our new collection with 8 creators via InfluenceOrbit. The content quality and reach exceeded our expectations — all within our budget.",
+    author: "Arjun Kapoor",
+    role: "Co-Founder, UrbanStitch (Fashion Startup)",
   },
   {
-    quote: "The ROI on our influencer campaigns improved by 4x after switching to InfluenceOrbit. Their creator matching is spot on.",
-    author: "Digital Marketing Head",
-    role: "Fashion Brand Partner",
+    quote: "InfluenceOrbit gave us a dedicated campaign manager who handled everything end-to-end. It felt like having an in-house influencer marketing team.",
+    author: "Meera Joshi",
+    role: "Brand Manager, GlowNaturals (Skincare)",
   },
   {
-    quote: "No more back-and-forth with unreliable influencers. InfluenceOrbit handles everything — from outreach to final deliverables.",
-    author: "Startup Founder",
-    role: "Health & Wellness Brand",
+    quote: "Pehle hum 2 weeks lagate the sahi influencer dhundhne mein. Ab InfluenceOrbit 48 hours mein curated list deta hai with proper analytics. Game changer!",
+    author: "Vikram Singh",
+    role: "Growth Lead, FitFuel (Health & Wellness)",
   },
 ];
 
