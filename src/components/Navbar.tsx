@@ -36,21 +36,6 @@ const Navbar = () => {
           <button onClick={() => scrollTo("how-it-works")} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
             How It Works
           </button>
-          <a
-            href={CREATOR_FORM}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-4 py-2 text-sm font-medium rounded-lg border border-border hover:border-primary/50 text-foreground transition-colors"
-          >
-            Join as Creator
-          </a>
-          {/* Sticky CTA */}
-          <StrategyCallDialog>
-            <button className="px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:opacity-90 transition-opacity flex items-center gap-2 glow-purple">
-              <Rocket size={14} />
-              Book Strategy Call
-            </button>
-          </StrategyCallDialog>
         </div>
 
         {/* Mobile toggle */}
