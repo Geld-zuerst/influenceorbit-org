@@ -45,13 +45,12 @@ const Navbar = () => {
             Join as Creator
           </a>
           {/* Sticky CTA */}
-          <button
-            onClick={() => scrollTo("brand-lead-form")}
-            className="px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:opacity-90 transition-opacity flex items-center gap-2 glow-purple"
-          >
-            <Rocket size={14} />
-            Book Strategy Call
-          </button>
+          <StrategyCallDialog>
+            <button className="px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:opacity-90 transition-opacity flex items-center gap-2 glow-purple">
+              <Rocket size={14} />
+              Book Strategy Call
+            </button>
+          </StrategyCallDialog>
         </div>
 
         {/* Mobile toggle */}
