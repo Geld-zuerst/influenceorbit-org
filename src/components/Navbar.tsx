@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Rocket } from "lucide-react";
 import logo from "@/assets/logo.jpg";
+import StrategyCallDialog from "@/components/StrategyCallDialog";
 
 const CREATOR_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSc7iPIyMFIlg9_ArSYRqzfkV0cefoaxceIxKYDMHLb8vDf8uQ/viewform?usp=dialog";
 
@@ -44,13 +45,12 @@ const Navbar = () => {
             Join as Creator
           </a>
           {/* Sticky CTA */}
-          <button
-            onClick={() => scrollTo("brand-lead-form")}
-            className="px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:opacity-90 transition-opacity flex items-center gap-2 glow-purple"
-          >
-            <Rocket size={14} />
-            Book Strategy Call
-          </button>
+          <StrategyCallDialog>
+            <button className="px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground hover:opacity-90 transition-opacity flex items-center gap-2 glow-purple">
+              <Rocket size={14} />
+              Book Strategy Call
+            </button>
+          </StrategyCallDialog>
         </div>
 
         {/* Mobile toggle */}
@@ -86,13 +86,12 @@ const Navbar = () => {
               >
                 Join as Creator
               </a>
-              <button
-                onClick={() => scrollTo("brand-lead-form")}
-                className="px-4 py-2.5 text-sm font-semibold rounded-lg bg-primary text-primary-foreground text-center hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
-              >
-                <Rocket size={14} />
-                Book Strategy Call
-              </button>
+              <StrategyCallDialog>
+                <button className="px-4 py-2.5 text-sm font-semibold rounded-lg bg-primary text-primary-foreground text-center hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                  <Rocket size={14} />
+                  Book Strategy Call
+                </button>
+              </StrategyCallDialog>
             </div>
           </motion.div>
         )}
