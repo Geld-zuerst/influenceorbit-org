@@ -2,22 +2,7 @@ import { useState } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
 import { Send, CheckCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "919876543210"; // UPDATE with actual number
-
-const campaignGoals = [
-  "Brand Awareness",
-  "Product Launch",
-  "Lead Generation",
-  "Sales / Conversions",
-  "Content Creation",
-];
-
-const budgetRanges = [
-  "Under ₹50,000",
-  "₹50,000 – ₹1,00,000",
-  "₹1,00,000 – ₹5,00,000",
-  "₹5,00,000+",
-];
+const WHATSAPP_NUMBER = "917070538208";
 
 interface StrategyCallDialogProps {
   children: React.ReactNode;
@@ -34,7 +19,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
     message: "",
   });
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
@@ -80,7 +65,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
         ) : (
           <>
             <DialogHeader>
-              <DialogTitle>Book a Free Strategy Call</DialogTitle>
+              <DialogTitle>Start Your Campaign</DialogTitle>
               <DialogDescription>
                 Apne campaign ki details bharo — hum WhatsApp pe turant connect karenge.
               </DialogDescription>
@@ -88,7 +73,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
             <form onSubmit={handleSubmit} className="space-y-4 mt-2">
               <div>
                 <label htmlFor="brandName" className="text-sm font-medium mb-1.5 block">Brand Name *</label>
-                <input type="text" id="brandName" name="brandName" required value={formData.brandName} onChange={handleChange} placeholder="Your brand name" className={inputClass} />
+                <input type="text" id="brandName" name="brandName" required value={formData.brandName} onChange={handleChange} placeholder="Your brand or company name" className={inputClass} />
               </div>
               <div>
                 <label htmlFor="email" className="text-sm font-medium mb-1.5 block">Email *</label>
@@ -96,21 +81,15 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
               </div>
               <div>
                 <label htmlFor="campaignGoal" className="text-sm font-medium mb-1.5 block">Campaign Goal *</label>
-                <select id="campaignGoal" name="campaignGoal" required value={formData.campaignGoal} onChange={handleChange} className={inputClass}>
-                  <option value="" disabled>Select goal</option>
-                  {campaignGoals.map(g => <option key={g} value={g}>{g}</option>)}
-                </select>
+                <input type="text" id="campaignGoal" name="campaignGoal" required value={formData.campaignGoal} onChange={handleChange} placeholder="e.g. Brand Awareness, Product Launch, Sales" className={inputClass} />
               </div>
               <div>
                 <label htmlFor="budgetRange" className="text-sm font-medium mb-1.5 block">Budget Range *</label>
-                <select id="budgetRange" name="budgetRange" required value={formData.budgetRange} onChange={handleChange} className={inputClass}>
-                  <option value="" disabled>Select budget</option>
-                  {budgetRanges.map(b => <option key={b} value={b}>{b}</option>)}
-                </select>
+                <input type="text" id="budgetRange" name="budgetRange" required value={formData.budgetRange} onChange={handleChange} placeholder="e.g. ₹50,000 – ₹1,00,000" className={inputClass} />
               </div>
               <div>
                 <label htmlFor="message" className="text-sm font-medium mb-1.5 block">Message *</label>
-                <textarea id="message" name="message" required rows={3} value={formData.message} onChange={handleChange} placeholder="Campaign details..." className={`${inputClass} resize-none`} />
+                <textarea id="message" name="message" required rows={3} value={formData.message} onChange={handleChange} placeholder="Tell us about your campaign requirements..." className={`${inputClass} resize-none`} />
               </div>
               <button type="submit" className="w-full py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-all flex items-center justify-center gap-2">
                 <Send size={16} />
