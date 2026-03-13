@@ -43,7 +43,7 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6"
             >
-              Turn Creator Influence Into{" "}
+              India's Best Influencer Marketing Agency —{" "}
               <span className="gradient-text">Real Brand Growth</span>
             </motion.h1>
 
