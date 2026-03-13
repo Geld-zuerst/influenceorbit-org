@@ -3,8 +3,8 @@ import { useRef, useEffect, useState } from "react";
 import { Users, Building2, TrendingUp, Award } from "lucide-react";
 
 const stats = [
-  { icon: Building2, value: 50, suffix: "+", label: "Brand Campaigns" },
-  { icon: Users, value: 200, suffix: "+", label: "Vetted Creators" },
+  { icon: Building2, value: 10, suffix: "+", label: "Brand Collabs" },
+  { icon: Users, value: 100, suffix: "+", label: "Vetted Creators" },
   { icon: TrendingUp, value: 3, suffix: "x", label: "Avg. ROI Delivered" },
   { icon: Award, value: 95, suffix: "%", label: "Client Satisfaction" },
 ];
