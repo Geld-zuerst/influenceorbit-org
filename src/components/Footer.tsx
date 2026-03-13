@@ -55,9 +55,12 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-border/50 pt-6 text-center">
+        <div className="border-t border-border/50 pt-6 text-center space-y-1">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} InfluenceOrbit. All rights reserved.
+          </p>
+          <p className="text-xs text-muted-foreground">
+            Established on 26 FEB 2026
           </p>
         </div>
       </div>
