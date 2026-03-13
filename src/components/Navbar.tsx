@@ -33,6 +33,9 @@ const Navbar = () => {
           <button onClick={() => scrollTo("how-it-works")} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
             How It Works
           </button>
+          <button onClick={() => scrollTo("faq")} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            FAQ
+          </button>
         </div>
 
         {/* Mobile toggle */}
@@ -59,6 +62,9 @@ const Navbar = () => {
               </button>
               <button onClick={() => scrollTo("how-it-works")} className="text-left text-sm text-muted-foreground hover:text-foreground transition-colors">
                 How It Works
+              </button>
+              <button onClick={() => scrollTo("faq")} className="text-left text-sm text-muted-foreground hover:text-foreground transition-colors">
+                FAQ
               </button>
             </div>
           </motion.div>
