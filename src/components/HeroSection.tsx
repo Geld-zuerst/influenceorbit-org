@@ -43,7 +43,7 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6"
             >
-              Turn Creator Influence Into{" "}
+              India's Best Influencer Marketing Agency —{" "}
               <span className="gradient-text">Real Brand Growth</span>
             </motion.h1>
 
@@ -129,7 +129,8 @@ const HeroSection = () => {
               <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-primary/20 to-accent/20 blur-2xl" />
               <img
                 src={bannerImg}
-                alt="InfluenceOrbit — Influencer Marketing Services"
+                alt="InfluenceOrbit influencer marketing agency connecting brands with creators in India"
+                loading="eager"
                 className="relative rounded-2xl shadow-2xl border border-border/30 max-w-md w-full"
               />
             </motion.div>
