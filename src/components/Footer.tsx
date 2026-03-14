@@ -59,9 +59,6 @@ const Footer = () => {
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} InfluenceOrbit. All rights reserved.
           </p>
-          <p className="text-xs text-muted-foreground">
-            Established on 26 FEB 2026
-          </p>
         </div>
       </div>
     </footer>
