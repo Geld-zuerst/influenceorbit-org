@@ -129,7 +129,7 @@ const HeroSection = () => {
                 loading="eager"
                 className="relative rounded-2xl shadow-2xl border border-border/30 max-w-md w-full"
               />
-            </motion.div>
+            </div>
           </motion.div>
         </div>
       </div>
