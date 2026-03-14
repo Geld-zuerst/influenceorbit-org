@@ -48,7 +48,7 @@ const Footer = () => {
               <a href="https://www.instagram.com/influence0rbit?igsh=MW5iN3Q4d2J5MnJnag==" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
                 <Instagram size={16} className="text-muted-foreground" />
               </a>
-              <a href="#" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
+              <a href="https://www.linkedin.com/in/harsh-tiwari-1110593b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
                 <Linkedin size={16} className="text-muted-foreground" />
               </a>
             </div>
@@ -58,9 +58,6 @@ const Footer = () => {
         <div className="border-t border-border/50 pt-6 text-center space-y-1">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} InfluenceOrbit. All rights reserved.
-          </p>
-          <p className="text-xs text-muted-foreground">
-            Established on 26 FEB 2026
           </p>
         </div>
       </div>

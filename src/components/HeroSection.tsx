@@ -43,8 +43,8 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6"
             >
-              India's Best Influencer Marketing Agency —{" "}
-              <span className="gradient-text">Real Brand Growth</span>
+              InfluenceOrbit is a creator-first influencer marketing agency that focuses on{" "}
+              <span className="gradient-text">strategic, performance-driven collaborations.</span>
             </motion.h1>
 
             <motion.p
@@ -121,11 +121,7 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="hidden lg:flex justify-center"
           >
-            <motion.div
-              animate={{ y: [0, -12, 0] }}
-              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              className="relative"
-            >
+            <div className="relative">
               <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-primary/20 to-accent/20 blur-2xl" />
               <img
                 src={bannerImg}
@@ -133,7 +129,7 @@ const HeroSection = () => {
                 loading="eager"
                 className="relative rounded-2xl shadow-2xl border border-border/30 max-w-md w-full"
               />
-            </motion.div>
+            </div>
           </motion.div>
         </div>
       </div>
