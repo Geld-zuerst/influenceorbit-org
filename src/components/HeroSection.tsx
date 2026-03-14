@@ -43,8 +43,8 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6"
             >
-              India's Best Influencer Marketing Agency —{" "}
-              <span className="gradient-text">Real Brand Growth</span>
+              InfluenceOrbit is a creator-first influencer marketing agency that focuses on{" "}
+              <span className="gradient-text">strategic, performance-driven collaborations.</span>
             </motion.h1>
 
             <motion.p
