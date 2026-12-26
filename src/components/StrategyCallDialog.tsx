@@ -2,8 +2,6 @@ import { useState } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
 import { Send, CheckCircle } from "lucide-react";
 
-const WHATSAPP_NUMBER = "917070538208";
-
 interface StrategyCallDialogProps {
   children: React.ReactNode;
 }
@@ -26,10 +24,9 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    const text = `*New Campaign Inquiry* 🚀\n\n*Brand:* ${formData.brandName}\n*Email:* ${formData.email}\n*Goal:* ${formData.campaignGoal}\n*Budget:* ${formData.budgetRange}\n*Message:* ${formData.message}`;
-
-    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-    window.open(whatsappUrl, "_blank");
+    const subject = encodeURIComponent(`Campaign inquiry from ${formData.brandName}`);
+    const body = encodeURIComponent(`Brand: ${formData.brandName}\nEmail: ${formData.email}\nGoal: ${formData.campaignGoal}\nBudget: ${formData.budgetRange}\nMessage: ${formData.message}`);
+    window.location.href = `mailto:Influenceorbit15@gmail.com?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -55,7 +52,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
             <DialogHeader>
               <DialogTitle className="text-center">Thank You!</DialogTitle>
               <DialogDescription className="text-center">
-                WhatsApp pe message open ho gaya hoga. Send karo aur humari team 24 hours mein reply karegi.
+                Your email application should open with the inquiry ready to send.
               </DialogDescription>
             </DialogHeader>
             <button onClick={resetForm} className="text-sm text-primary hover:underline mt-4">
@@ -67,7 +64,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
             <DialogHeader>
               <DialogTitle>Start Your Campaign</DialogTitle>
               <DialogDescription>
-                Apne campaign ki details bharo — hum WhatsApp pe turant connect karenge.
+                Share your campaign details — we’ll continue the conversation by email.
               </DialogDescription>
             </DialogHeader>
             <form onSubmit={handleSubmit} className="space-y-4 mt-2">
@@ -93,7 +90,7 @@ const StrategyCallDialog = ({ children }: StrategyCallDialogProps) => {
               </div>
               <button type="submit" className="w-full py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-all flex items-center justify-center gap-2">
                 <Send size={16} />
-                Send via WhatsApp
+                Send by Email
               </button>
             </form>
           </>

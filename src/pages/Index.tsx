@@ -12,7 +12,6 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import FAQSection from "@/components/FAQSection";
 import FinalCTASection from "@/components/FinalCTASection";
 import Footer from "@/components/Footer";
-import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import ScrollProgress from "@/components/ScrollProgress";
 
 const Index = () => {
@@ -33,7 +32,6 @@ const Index = () => {
       <FAQSection />
       <FinalCTASection />
       <Footer />
-      <FloatingWhatsApp />
     </div>
   );
 };

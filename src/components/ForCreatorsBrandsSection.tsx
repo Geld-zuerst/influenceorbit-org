@@ -49,7 +49,7 @@ const ForCreatorsBrandsSection = () => {
   const isCreators = activeTab === "creators";
 
   return (
-    <section id="for-creators-brands" ref={ref} className="py-24 section-gradient">
+    <section id="creator-network" ref={ref} className="py-24 section-gradient">
       <div className="container mx-auto px-6 max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

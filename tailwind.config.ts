@@ -14,7 +14,9 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
+        sans: ["Archivo", "Helvetica Neue", "Arial", "sans-serif"],
+        display: ["Archivo", "Helvetica Neue", "Arial", "sans-serif"],
+        editorial: ["Instrument Serif", "Georgia", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",

@@ -51,13 +51,13 @@ const StatsSection = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: 0.1 * i }}
-              className="text-center"
+              className="rounded-2xl border border-border/50 bg-card/40 px-3 py-6 text-center backdrop-blur-sm"
             >
-              <div className="mx-auto w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-3">
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl border border-primary/20 bg-primary/10">
                 <stat.icon size={22} className="text-primary" />
               </div>
               <AnimatedNumber target={stat.value} suffix={stat.suffix} inView={isInView} />
-              <p className="text-sm text-muted-foreground mt-1">{stat.label}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{stat.label}</p>
             </motion.div>
           ))}
         </div>

@@ -1,71 +1,44 @@
-import { Instagram, Linkedin, Mail, Phone } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
-const Footer = () => {
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
-
-  return (
-    <footer className="border-t border-border/50 py-12">
-      <div className="container mx-auto px-6 max-w-5xl">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
-          <div>
-            <p className="text-lg font-bold mb-3">
-              <span className="gradient-text">Influence</span>Orbit
-            </p>
-            <p className="text-sm text-muted-foreground">
-              Strategic influencer marketing for brands & creators.
-            </p>
-          </div>
-
-          <div>
-            <p className="text-sm font-semibold mb-3">Links</p>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="hover:text-foreground transition-colors">About</button></li>
-              <li><button onClick={() => scrollTo("for-creators")} className="hover:text-foreground transition-colors">For Creators</button></li>
-              <li><button onClick={() => scrollTo("for-brands")} className="hover:text-foreground transition-colors">For Brands</button></li>
-              <li><button onClick={() => scrollTo("for-brands")} className="hover:text-foreground transition-colors">Contact</button></li>
-            </ul>
-          </div>
-
-          <div>
-            <p className="text-sm font-semibold mb-3">Contact</p>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li className="flex items-center gap-2">
-                <Mail size={14} />
-                <a href="mailto:Influenceorbit15@gmail.com" className="hover:text-foreground transition-colors">Influenceorbit15@gmail.com</a>
-              </li>
-              <li className="flex items-center gap-2">
-                <Phone size={14} />
-                <a href="tel:7070538208" className="hover:text-foreground transition-colors">7070538208</a>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <p className="text-sm font-semibold mb-3">Social</p>
-            <div className="flex gap-3">
-              <a href="https://www.instagram.com/influence0rbit?igsh=MW5iN3Q4d2J5MnJnag==" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
-                <Instagram size={16} className="text-muted-foreground" />
-              </a>
-              <a href="#" className="p-2 rounded-lg bg-secondary hover:bg-primary/10 transition-colors">
-                <Linkedin size={16} className="text-muted-foreground" />
-              </a>
-            </div>
-          </div>
+const Footer = () => (
+  <footer className="overflow-hidden bg-[#080808] text-[#F9F5EB]">
+    <div className="grid gap-12 px-5 py-16 md:grid-cols-[1fr_1fr_1fr] md:px-10">
+      <div>
+        <p className="text-sm font-black tracking-[-0.04em]">INFLUENCEORBIT</p>
+        <p className="mt-5 max-w-xs text-sm leading-relaxed text-[#F9F5EB]/60">
+          A strategic creative agency connecting brands and creators to build lasting cultural impact.
+        </p>
+      </div>
+      <div className="grid grid-cols-2 gap-8 text-sm">
+        <div className="space-y-3">
+          <p className="mb-5 text-[10px] tracking-[0.2em] text-[#F9F5EB]/50">EXPLORE</p>
+          <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="block">Home</button>
+          <button onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })} className="block">About</button>
+          <button onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })} className="block">Services</button>
         </div>
-
-        <div className="border-t border-border/50 pt-6 text-center space-y-1">
-          <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} InfluenceOrbit. All rights reserved.
-          </p>
-          <p className="text-xs text-muted-foreground">
-            Established on 26 FEB 2026
-          </p>
+        <div className="space-y-3">
+          <p className="mb-5 text-[10px] tracking-[0.2em] text-[#F9F5EB]/50">CONNECT</p>
+          <a href="https://www.instagram.com/influence0rbit?igsh=MW5iN3Q4d2J5MnJnag==" target="_blank" rel="noreferrer" className="block">Instagram</a>
+          <a href="#" className="block">LinkedIn</a>
+          <a href="mailto:Influenceorbit15@gmail.com" className="flex items-center gap-1">Email <ArrowUpRight size={13} /></a>
         </div>
       </div>
-    </footer>
-  );
-};
+      <a href="mailto:Influenceorbit15@gmail.com" className="font-[Instrument_Serif] text-4xl leading-none md:text-right">
+        Let’s create
+        <br />
+        something.
+      </a>
+    </div>
+    <div className="px-5 pb-3 md:px-10">
+      <p className="whitespace-nowrap text-center font-display text-[12.2vw] font-black leading-[0.72] tracking-[-0.075em] text-[#F9F5EB]">
+        INFLUENCEORBIT
+      </p>
+      <div className="mt-8 flex justify-between border-t border-[#F9F5EB]/20 pt-4 text-[9px] tracking-[0.16em] text-[#F9F5EB]/50">
+        <span>© {new Date().getFullYear()} INFLUENCEORBIT</span>
+        <span>CREATORS / CULTURE / CONNECTIONS</span>
+      </div>
+    </div>
+  </footer>
+);
 
 export default Footer;
