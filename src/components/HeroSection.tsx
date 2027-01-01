@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import campaignImg from "@/assets/banner.png";
 
 const HeroSection = () => {
   return (
@@ -27,14 +26,6 @@ const HeroSection = () => {
             Influence that moves culture.
           </motion.p>
 
-          <motion.div
-            initial={{ opacity: 0, scale: 0.97 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.75, delay: 0.12 }}
-            className="relative h-28 overflow-hidden border border-[#080808]/25 md:h-44"
-          >
-            <img src={campaignImg} alt="InfluenceOrbit campaign artwork" className="h-full w-full object-cover grayscale-[35%]" />
-          </motion.div>
         </div>
 
         <div className="mt-auto mb-6 md:mb-10">
