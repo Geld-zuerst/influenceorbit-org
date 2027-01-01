@@ -78,4 +78,4 @@ Each section's text lives in the component that renders it, so most edits are in
 
 ## Deploying
 
-The site publishes through Lovable to https://influenceorbit-org.lovable.app, which is also the canonical URL and the target in `public/robots.txt` and `public/sitemap.xml`. The build output is plain static files, so any static host works.
+The site publishes through Vercel to https://influenceorbit-org.vercel.app/, which is also the canonical URL and the target in `public/robots.txt` and `public/sitemap.xml`. The build output is plain static files, so any static host works.
