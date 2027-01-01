@@ -34,9 +34,6 @@ const HeroSection = () => {
             className="relative h-28 overflow-hidden border border-[#080808]/25 md:h-44"
           >
             <img src={campaignImg} alt="InfluenceOrbit campaign artwork" className="h-full w-full object-cover grayscale-[35%]" />
-            <div className="absolute inset-0 grid place-items-center bg-[#080808]/10">
-              <span className="grid h-11 w-11 place-items-center rounded-full border border-[#F9F5EB] bg-[#080808]/20 text-[10px] text-[#F9F5EB]">▶</span>
-            </div>
           </motion.div>
         </div>
 
