@@ -44,7 +44,7 @@ const HeroSection = () => {
             transition={{ duration: 0.85, delay: 0.48 }}
             className="relative -mt-[0.5vw] h-[14vw] overflow-hidden"
           >
-            <div className="absolute inset-0 whitespace-nowrap text-center font-display text-[15vw] font-black leading-[0.69] tracking-[-0.078em]">
+            <div className="absolute inset-0 mt-[15px] whitespace-nowrap text-center font-display text-[15vw] font-black leading-[0.69] tracking-[-0.078em]">
               ORBIT
             </div>
             <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-[#080808]/20" />
