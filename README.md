@@ -39,7 +39,6 @@ All copy, stats and testimonials are hardcoded in the components; nothing is loa
 - lucide-react icons
 - react-router-dom with two routes: `/` (Index) and `*` (NotFound)
 - Fonts: Archivo and Instrument Serif, loaded from Google Fonts in `src/index.css`
-- Vitest and Testing Library, set up but only an example test so far
 
 ## Project structure
 
@@ -52,11 +51,10 @@ src/
   index.css           Tailwind layers, colour tokens, glass-card and glow helpers
   pages/              Index.tsx (the landing page) and NotFound.tsx
   components/         one file per section, plus Navbar and ScrollProgress
-  components/ui/      shadcn/ui primitives used by the accordion, dialog and toasts
-  hooks/              use-mobile, use-toast
+  components/ui/      shadcn/ui primitives used by the accordion and toasts
+  hooks/              use-toast
   lib/utils.ts        cn() class merge helper
-  test/               vitest setup and an example test
-  assets/             banner and brand imagery
+  assets/             hero banner image
 tailwind.config.ts    fonts, colour tokens, keyframes
 vite.config.ts        port 8080, "@" alias for src
 components.json       shadcn/ui config
@@ -70,7 +68,6 @@ npm run dev      # http://localhost:8080
 npm run build    # static build into dist/
 npm run preview
 npm run lint
-npm run test
 ```
 
 No environment variables and no API keys. Everything the site needs is in the code.
